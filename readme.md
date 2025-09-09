@@ -1,0 +1,1 @@
+# Hero Restaurant (Figma) Projesi Bu Repo'da
